@@ -1,6 +1,6 @@
 # Hey there! 👋
 
-I'm **[Rajesh Biswas]([https://rajeshbiswas.dev/](https://www.linkedin.com/in/rajeshbsws557/))**, a Flutter Developer and Cloud Enthusiast based in **Bangladesh**.
+I'm **[Rajesh Biswas](https://www.linkedin.com/in/rajeshbsws557)**, a Flutter Developer and Cloud Enthusiast based in **Bangladesh**.
 
 I design and build cross-platform mobile applications and scalable backend systems.
 
