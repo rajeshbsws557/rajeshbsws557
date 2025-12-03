@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**rajeshbsws557/rajeshbsws557** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **[Rajesh Biswas](https://rajeshbiswas.dev/)**, a Flutter Developer and Cloud Enthusiast based in **Dhaka, Bangladesh**.
 
-Here are some ideas to get you started:
+I design and build cross-platform mobile applications and scalable backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I love infrastructure so much that I **built my own private cloud** using **Apache CloudStack** on my Proxmox homelab.
+
+My main tech stack is **Flutter, Node.js, Firebase, and MongoDB**. My favorite tools are **Apache CloudStack, Proxmox, OpenNebula, and AWS**.
+
+I've worked on **15+ projects** and maintain a robust homelab running services like Supabase, n8n, and Pi-hole.
+
+If you want to work together or see how I manage my cloud, **[my portfolio is available here](https://rajeshbiswas.dev/)**!
+
+### Fun Facts:
+
+- ☁️ I operate my own local cloud data center
+- 🐧 I love self-hosting (CloudStack > Public Cloud)
+- 💻 I offer 24/7 support for my projects
+- **Hobbies:** Homelabbing, system design, Flutter dev
