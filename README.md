@@ -1,12 +1,12 @@
 # Hey there! 👋
 
-I'm **[Rajesh Biswas](https://rajeshbiswas.dev/)**, a Flutter Developer and Cloud Enthusiast based in **Dhaka, Bangladesh**.
+I'm **[Rajesh Biswas]([https://rajeshbiswas.dev/](https://www.linkedin.com/in/rajeshbsws557/))**, a Flutter Developer and Cloud Enthusiast based in **Bangladesh**.
 
 I design and build cross-platform mobile applications and scalable backend systems.
 
 I love infrastructure so much that I **built my own private cloud** using **Apache CloudStack** on my Proxmox homelab.
 
-My main tech stack is **Flutter, Node.js, Firebase, and MongoDB**. My favorite tools are **Apache CloudStack, Proxmox, OpenNebula, and AWS**.
+My main tech stack is **Flutter, Node.js, Firebase, SQL and MongoDB**. My favorite tools are **Apache CloudStack, Proxmox, OpenNebula, and AWS**.
 
 I've worked on **15+ projects** and maintain a robust homelab running services like Supabase, n8n, and Pi-hole.
 
